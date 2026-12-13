@@ -8,7 +8,7 @@ After working on about 50 vehicles, I knew the questions I kept asking by heart.
 
 I designed a booking flow that collects those answers in one request. I chose manual approval because two jobs can be an hour apart on the calendar and still be too far apart to drive between. A pending request holds the slot until I make a decision.
 
-[View the booking site](https://mobile-tire-swap-gta-27.soundpepper9.chatgpt.site/) · [Explore the Python prototype](https://github.com/hamzaalshantout/hamzaalshantout/tree/main/tireswap)
+[View the booking site](https://swiftswapgta.pages.dev/) · [Explore the Python prototype](https://github.com/hamzaalshantout/hamzaalshantout/tree/main/tireswap)
 
 ## Python coursework
 
