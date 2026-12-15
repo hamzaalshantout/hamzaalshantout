@@ -2,6 +2,12 @@
 
 I'm a student in Ontario learning Python and web development. I like working on cars, and my first idea for a booking website came from a problem I ran into while running a seasonal tire swap service.
 
+## NoRep
+
+A workout game where your camera is the judge. It counts clean pushups, squats and curls, and calls **NO REP** on the half ones. Clean reps earn points and move you up from Bronze to Diamond.
+
+[Play NoRep](https://hamzaalshantout.github.io/norep/) · [See the code](https://github.com/hamzaalshantout/norep)
+
 ## TireSwap
 
 After working on about 50 vehicles, I knew the questions I kept asking by heart. What car do you drive? Are the tires on rims? Where and when should we meet?
