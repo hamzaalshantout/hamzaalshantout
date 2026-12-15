@@ -6,7 +6,7 @@ I'm a student in Ontario learning Python and web development. I like working on 
 
 A workout game where your camera is the judge. It counts clean pushups, squats and curls, and calls **NO REP** on the half ones. Clean reps earn points and move you up from Bronze to Diamond.
 
-[Play NoRep](https://hamzaalshantout.github.io/norep/) · [See the code](https://github.com/hamzaalshantout/norep)
+[Play NoRep](https://playnorep.pages.dev/) · [See the code](https://github.com/hamzaalshantout/norep)
 
 ## TireSwap
 
