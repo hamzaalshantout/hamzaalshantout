@@ -1,6 +1,6 @@
 # TireSwap · Python prototype
 
-A Flask and SQLite prototype for a mobile tire swap service. I defined the scheduling rules and customer flow based on my experience running the service. I used AI assistance for implementation. The [live site](https://swiftswapgta.pages.dev/) runs a separate JavaScript and SQL implementation.
+A Flask and SQLite prototype for a mobile tire swap service. I defined the scheduling rules and customer flow based on my experience running the service. The [live site](https://swiftswapgta.pages.dev/) runs a separate JavaScript and SQL implementation.
 
 ## How a request works
 
